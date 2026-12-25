@@ -1,4 +1,4 @@
-﻿#include <iostream>                                                            // Подключаем нужную библиотеку для ввода и вывода, используем пространство имён
+﻿#include <iostream>                                                            // Подключаем библиотеку, используем пространство имён
 using namespace std;
 void add(double a, double b, double c, double d, double& re, double& im);      // Объявляем функцию для сложения комплексных чисел
 void subtract(double a, double b, double c, double d, double& re, double& im); // Объявляем функцию для вычитания комплексных чисел
